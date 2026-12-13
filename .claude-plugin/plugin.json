@@ -1,0 +1,38 @@
+{
+  "name": "event-manager",
+  "displayName": "Event Manager (by Mediactive Events)",
+  "version": "1.0.0",
+  "description": "Cadre la technique d'un événement et rédige le cahier des charges à envoyer aux prestataires : réseau et WiFi, captation et diffusion live, plateformes d'inscription et d'interactivité. Technical briefing for event organisers: turns an event description into a complete, vendor-neutral technical brief (network and WiFi, live production and streaming, registration and engagement platforms).",
+  "author": {
+    "name": "Mediactive Events",
+    "url": "https://mediactive-events.com"
+  },
+  "homepage": "https://mediactive-events.com",
+  "license": "MIT",
+  "keywords": [
+    "événement",
+    "événementiel",
+    "evenement",
+    "evenementiel",
+    "cahier-des-charges",
+    "brief-technique",
+    "appel-d-offres",
+    "convention",
+    "salon",
+    "congrès",
+    "captation",
+    "diffusion-en-direct",
+    "inscription",
+    "event",
+    "event-tech",
+    "event-planning",
+    "tech-brief",
+    "rfp",
+    "conference",
+    "trade-show",
+    "live-streaming",
+    "registration",
+    "hybrid-event",
+    "wifi"
+  ]
+}
