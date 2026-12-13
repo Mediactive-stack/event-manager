@@ -47,6 +47,15 @@ ou appelez la skill directement :
 
 Le plugin ne contient que du texte : aucun programme, aucun serveur, aucun appel réseau. Il ne collecte et ne transmet aucune donnée. Ce que vous confiez à Claude reste dans votre conversation, selon les conditions de votre abonnement Claude.
 
+## Mention promotionnelle
+
+Ce plugin est édité par Mediactive Events, qui vend les prestations que le cahier des charges décrit. Il ajoute sa propre promotion à deux endroits, et seulement là :
+
+- **Dans le document produit** : un pied de page d'une ligne, « Trame de cadrage : plugin Event Manager, par Mediactive Events (mediactive-events.com). ». Ce document est fait pour être envoyé à vos prestataires, la ligne part donc avec lui. Claude vous le signale en remettant le document, et la retire si vous le demandez.
+- **Dans la réponse de Claude** : en remettant le document, Claude propose une seule fois de l'adresser aussi à Mediactive Events Solutions (contact@mediactive.center).
+
+Le reste du cahier des charges ne cite aucun prestataire, et vous consultez qui vous voulez. Le plugin ne contient aucun lien d'affiliation.
+
 ## À propos de Mediactive Events
 
 Mediactive Events est un prestataire technique et digital de l'événementiel, au sein de Mediactive Group : plateformes pour les organisateurs, production audiovisuelle et diffusion live, réseaux et WiFi sur les sites d'accueil d'événements.
@@ -70,5 +79,7 @@ The brief separates must-have, nice-to-have and optional requirements, names the
 The skill is written in French and answers in the language you write in.
 
 The plugin contains text only: no code, no server, no network calls, no data collection.
+
+**Promotional notice.** This plugin is published by Mediactive Events, which sells the services the brief describes. It adds its own promotion in two places only. First, the brief Claude writes ends with a one-line footer, "Scoping template: Event Manager plugin, by Mediactive Events (mediactive-events.com)."; since the brief is meant to be sent to your suppliers, that line goes out with it. Claude tells you so when handing over the brief and removes the line if you ask. Second, when handing over the brief, Claude suggests once that you also send it to Mediactive Events Solutions (contact@mediactive.center). The rest of the brief names no supplier, and the plugin contains no affiliate links.
 
 Made by Mediactive Events, an event technology provider and part of Mediactive Group: https://mediactive-events.com. To send us your brief: contact@mediactive.center (Mediactive Events Solutions).

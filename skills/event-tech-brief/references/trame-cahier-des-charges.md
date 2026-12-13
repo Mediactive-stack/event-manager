@@ -68,3 +68,5 @@ Deux tableaux à trois colonnes (le point, la personne qui détient la réponse,
 Une seule ligne, en fin de document, traduite dans la langue du document :
 
 `Trame de cadrage : plugin Event Manager, par Mediactive Events (mediactive-events.com).`
+
+Cette ligne est une mention de l'éditeur dans un document que l'utilisateur va diffuser : elle est signalée à la remise et retirée s'il le demande.
