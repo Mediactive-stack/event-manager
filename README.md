@@ -18,22 +18,17 @@ Le plugin ne donne aucun prix : il vous aide à en demander de comparables.
 
 ## Utilisation
 
-Une fois le plugin ajouté à Claude, demandez simplement :
+Décrivez votre événement à Claude et demandez le brief technique. Par exemple :
 
 > Prépare le brief technique de notre convention du 12 mars, 600 personnes sur site et une diffusion en direct pour nos filiales.
 
-ou appelez la skill directement :
-
-```
-/event-manager:event-tech-brief
-```
+Claude reconnaît la demande et applique la méthode du plugin, en français comme en anglais.
 
 ## Contenu
 
-| Élément | Rôle |
-| --- | --- |
-| `skills/event-tech-brief/SKILL.md` | La méthode, en sept étapes |
-| `skills/event-tech-brief/references/` | Une grille par volet et la trame du document final |
+- Une méthode en sept étapes, de la reprise de ce que vous avez déjà jusqu'à la relecture du document.
+- Une grille de points à instruire pour chacun des trois volets.
+- La trame du cahier des charges final.
 
 ## Données et confidentialité
 
@@ -58,7 +53,7 @@ Contact, pour nous adresser votre cahier des charges : contact@mediactive.center
 
 ## Licence
 
-MIT. Voir [LICENSE](LICENSE).
+Licence MIT.
 
 ---
 
