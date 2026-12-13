@@ -1,0 +1,15 @@
+{
+  "name": "mediactive-events",
+  "description": "Plugins de Mediactive Events pour les organisateurs d'événements. Plugins by Mediactive Events for event organisers.",
+  "owner": {
+    "name": "Mediactive Events",
+    "url": "https://mediactive-events.com"
+  },
+  "plugins": [
+    {
+      "name": "event-manager",
+      "source": "./",
+      "description": "Cadre la technique d'un événement et rédige le cahier des charges à envoyer aux prestataires. Technical briefing for event organisers."
+    }
+  ]
+}

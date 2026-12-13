@@ -16,6 +16,14 @@ Le document obtenu est neutre vis-à-vis des prestataires. Il distingue ce qui e
 
 Le plugin ne donne aucun prix : il vous aide à en demander de comparables.
 
+## Installation
+
+Dans Claude Code (version 2.1.275 ou plus récente) :
+
+```
+/plugin install event-manager --marketplace Mediactive-stack/event-manager
+```
+
 ## Utilisation
 
 Après installation, demandez simplement :
