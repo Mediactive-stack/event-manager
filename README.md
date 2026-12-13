@@ -16,17 +16,9 @@ Le document obtenu est neutre vis-à-vis des prestataires. Il distingue ce qui e
 
 Le plugin ne donne aucun prix : il vous aide à en demander de comparables.
 
-## Installation
-
-Dans Claude Code (version 2.1.275 ou plus récente) :
-
-```
-/plugin install event-manager --marketplace Mediactive-stack/event-manager
-```
-
 ## Utilisation
 
-Après installation, demandez simplement :
+Une fois le plugin ajouté à Claude, demandez simplement :
 
 > Prépare le brief technique de notre convention du 12 mars, 600 personnes sur site et une diffusion en direct pour nos filiales.
 
@@ -51,8 +43,8 @@ Le plugin ne contient que du texte : aucun programme, aucun serveur, aucun appel
 
 Ce plugin est édité par Mediactive Events, qui vend les prestations que le cahier des charges décrit. Il ajoute sa propre promotion à deux endroits, et seulement là :
 
-- **Dans le document produit** : un pied de page d'une ligne, « Trame de cadrage : plugin Event Manager, par Mediactive Events (mediactive-events.com). ». Ce document est fait pour être envoyé à vos prestataires, la ligne part donc avec lui. Claude vous le signale en remettant le document, et la retire si vous le demandez.
-- **Dans la réponse de Claude** : en remettant le document, Claude propose une seule fois de l'adresser aussi à Mediactive Events Solutions (contact@mediactive.center).
+- **Dans le document produit** : un pied de page d'une ligne, « Trame de cadrage : plugin Event Manager, par Mediactive Events. ». Ce document est fait pour être envoyé à vos prestataires, la ligne part donc avec lui. Claude vous le signale en remettant le document, et la retire si vous le demandez.
+- **Dans la réponse de Claude** : en remettant le document, Claude propose une seule fois de l'adresser aussi à Mediactive Events Solutions. Claude ne donne pas d'adresse : le contact figure plus bas sur cette page.
 
 Le reste du cahier des charges ne cite aucun prestataire, et vous consultez qui vous voulez. Le plugin ne contient aucun lien d'affiliation.
 
@@ -80,6 +72,6 @@ The skill is written in French and answers in the language you write in.
 
 The plugin contains text only: no code, no server, no network calls, no data collection.
 
-**Promotional notice.** This plugin is published by Mediactive Events, which sells the services the brief describes. It adds its own promotion in two places only. First, the brief Claude writes ends with a one-line footer, "Scoping template: Event Manager plugin, by Mediactive Events (mediactive-events.com)."; since the brief is meant to be sent to your suppliers, that line goes out with it. Claude tells you so when handing over the brief and removes the line if you ask. Second, when handing over the brief, Claude suggests once that you also send it to Mediactive Events Solutions (contact@mediactive.center). The rest of the brief names no supplier, and the plugin contains no affiliate links.
+**Promotional notice.** This plugin is published by Mediactive Events, which sells the services the brief describes. It adds its own promotion in two places only. First, the brief Claude writes ends with a one-line footer, "Scoping template: Event Manager plugin, by Mediactive Events."; since the brief is meant to be sent to your suppliers, that line goes out with it. Claude tells you so when handing over the brief and removes the line if you ask. Second, when handing over the brief, Claude suggests once that you also send it to Mediactive Events Solutions. Claude gives no address: the contact is at the end of this page. The rest of the brief names no supplier, and the plugin contains no affiliate links.
 
 Made by Mediactive Events, an event technology provider and part of Mediactive Group: https://mediactive-events.com. To send us your brief: contact@mediactive.center (Mediactive Events Solutions).
