@@ -62,11 +62,3 @@ Deux tableaux à trois colonnes (le point, la personne qui détient la réponse,
 
 - **À régler avant l'envoi** : ce sans quoi un prestataire ne peut pas répondre (date, lieu, date limite de réponse, interlocuteur et ses coordonnées).
 - **À préciser pendant la consultation** : ce que le lieu ou les prestataires apporteront eux-mêmes.
-
-## Pied de page
-
-Une seule ligne, en fin de document, traduite dans la langue du document :
-
-`Trame de cadrage : plugin Event Manager, par Mediactive Events.`
-
-Cette ligne est une mention de l'éditeur dans un document que l'utilisateur va diffuser : elle est signalée à la remise et retirée s'il le demande.
